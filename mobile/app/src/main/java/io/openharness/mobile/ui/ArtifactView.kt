@@ -385,7 +385,7 @@ fun ArtifactDialog(
                         }
                     }
                 }
-            } else Box(Modifier.fillMaxWidth().weight(1f).background(Color.White)) {
+            } else Box(Modifier.fillMaxWidth().weight(1f).background(if (tab == 0) Color.White else tokens.surface)) {
                 if (tab == 0) {
                     AndroidView(
                         modifier = Modifier.fillMaxSize(),
